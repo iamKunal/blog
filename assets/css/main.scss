@@ -12,6 +12,13 @@ search: false
 	background: black;
 }
 @font-face {
+    // Subset to printable ASCII; only used for the prompt above the title.
+    font-family: DejaVuSansMonoPrompt;
+    src: url("/assets/fonts/DejaVuSansMono-Bold.woff2") format("woff2");
+    font-weight: bold;
+    font-display: swap;
+}
+@font-face {
     font-family: LucidaConsole;
     src: url("/assets/fonts/LucidaConsole.ttf");
 }
@@ -32,12 +39,26 @@ body {
 #site-nav a:hover{
 	color: white;
 }
+// Terminal prompt above the title. One pseudo-element, coloured per segment
+// with a gradient clipped to the text: stops are in `ch`, so they only line up
+// in a monospace font. Segments: "root@assaxor:" (13ch), "~#" (2ch), " ./blog".
 .site-title::before {
-  content: "";
-  background-size: 8em !important;
-  background: url("/assets/images/back-cropped.png") no-repeat;
-  height: 0.6em;
+  content: "root@assaxor:~# ./blog";
   display: block;
+  width: max-content;
+  white-space: pre;
+  font-family: DejaVuSansMonoPrompt, Menlo, "DejaVu Sans Mono", Consolas, "Liberation Mono", monospace;
+  font-weight: bold;
+  font-size: 0.6em;
+  line-height: 1.1;
+  color: #ff4848;
+  @supports ((-webkit-background-clip: text) or (background-clip: text)) {
+    background: linear-gradient(90deg, #ff4848 0 13ch, #72ff72 13ch 15ch, #bee3ff 15ch);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+  }
 }
 .site-title{
 	font-size: 1.75em;
@@ -96,30 +117,6 @@ img#teaser-image{
 .list__item{
 	padding-right:0px !important;
 }
-input.contact-submit{
-    color: white;
-    background-color: rgb(73, 78, 82);
-    padding: 10px;
-    padding-left: 40px;
-    padding-right: 40px;
-    border-radius: 10px;
-    float:right;
-}
-label {
-    display:flex;
-}
-#required{
-    padding-left: 5px;
-    float:left;
-    color: orangered;
-    font-size: 0.75rem;
-}
-/*
-#gform{
-	padding-right:250px;
-}
-*/
-
 .greedy-nav .hidden-links a {
   color: $text-color !important;
 }

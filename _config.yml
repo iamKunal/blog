@@ -14,13 +14,13 @@ title_separator          : " # "
 #logo                     : "/assets/images/back.png"
 name                     : "Kunal Gupta"
 url                      : "https://blog.stackpwn.in" # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
-baseurl                  : # the subpath of your site, e.g. "/blog"
+baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
 teaser                   :  # path of fallback teaser image, e.g. "/assets/images/500x300.png"
 # breadcrumbs            : false # true, false (default)
 words_per_minute         : 200
 comments:
-  provider               : "google-plus" # false (default), "disqus", "discourse", "facebook", "google-plus", "staticman", "custom"
+  provider               : false # false (default), "disqus", "discourse", "facebook", "google-plus", "staticman", "custom"
   disqus:
     shortname            : # https://help.disqus.com/customer/portal/articles/466208-what-s-a-shortname-
   discourse:
@@ -57,7 +57,7 @@ yandex_site_verification :
 
 # Social Sharing
 twitter:
-  username               : "_kunalgupta_"
+  username               : "assaxor"
 facebook:
   username               : "Assaxor"
   app_id                 :
@@ -72,17 +72,17 @@ social:
 
 # Analytics
 analytics:
-  provider               : "google" # false (default), "google", "google-universal", "custom"
+  provider               : "google-gtag" # false (default), "google", "google-universal", "custom"
   google:
-    tracking_id          : "UA-102180141-1"
+    tracking_id          : "G-M7JB0JBW7K"
 
 
 # Site Author
 author:
   name             : "Kunal Gupta"
   avatar           : "https://gravatar.com/avatar/e5379fb4f3dd89919b46c13ba2b6e838?s=200" # path of avatar image, e.g. "/assets/images/bio-photo.jpg"
-  bio              : "Software Development Engineer"
-  location         : "New Delhi, India"
+  bio              : "Principal Software Engineer"
+  location         : "Bengaluru, India"
   email            : "assaxor@gmail.com"
   uri              :
   bitbucket        :
@@ -176,9 +176,9 @@ timezone: 'Asia/Kolkata' # http://en.wikipedia.org/wiki/List_of_tz_database_time
 ## Plugins
 plugins:
   - jekyll-include-cache
+  - jekyll-sitemap
+  - jekyll-paginate
 #  - jekyll-archives
-#  - jekyll-paginate
-#  - jekyll-sitemap
 #  - jekyll-gist
 #  - jekyll-feed
 #  - jemoji
@@ -257,7 +257,7 @@ defaults:
       related: false
       classes:
       - wide
-remote_theme: "mmistakes/minimal-mistakes@4.24.0"
+remote_theme: "mmistakes/minimal-mistakes@4.28.1"
 
 
 search: true
