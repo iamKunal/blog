@@ -83,6 +83,11 @@ author:
   avatar           : "https://gravatar.com/avatar/e5379fb4f3dd89919b46c13ba2b6e838?s=200" # path of avatar image, e.g. "/assets/images/bio-photo.jpg"
   bio              : "Principal Software Engineer"
   location         : "Bengaluru, India"
+  home             : "https://links.stackpwn.in"
+  links:
+    - label: "Links"
+      icon: "fas fa-fw fa-link"
+      url: "https://links.stackpwn.in"
   email            : "assaxor@gmail.com"
   uri              :
   bitbucket        :
