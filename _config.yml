@@ -13,6 +13,7 @@ subtitle                 : *tagline
 title_separator          : " # "
 #logo                     : "/assets/images/back.png"
 name                     : "Kunal Gupta"
+description              : "Write-ups and notes on systems, Postgres and CTFs by Kunal Gupta."
 url                      : "https://blog.stackpwn.in" # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
@@ -62,7 +63,7 @@ facebook:
   username               : "Assaxor"
   app_id                 :
   publisher              :
-og_image                 : # Open Graph/Twitter default site image
+og_image                 : "https://gravatar.com/avatar/e5379fb4f3dd89919b46c13ba2b6e838?s=400" # Open Graph/Twitter default site image
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:
