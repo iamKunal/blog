@@ -2,6 +2,7 @@
 title: "About"
 layout: single
 permalink: /about/
+excerpt: "Principal Software Engineer at ClickHouse, leading the Postgres team in India. Previously PeerDB, AsknBid Tech and CodeNation."
 ---
 ### `whoami`
 
